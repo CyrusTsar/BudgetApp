@@ -1,0 +1,20 @@
+# Gradle
+.gradle/
+build/
+
+# Local config
+local.properties
+
+# Android Studio
+.idea/
+.idea/workspace.xml
+*.iml
+
+# Build outputs
+app/release/
+/captures
+.externalNativeBuild
+.cxx
+
+# Mac
+.DS_Store
