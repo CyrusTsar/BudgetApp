@@ -26,9 +26,8 @@
 
 Github Link: https://github.com/EMKNDN/prog7313-g2-2026-poe-fantastic-5-0.git
 
-Summative Video Link:
+Summative Video Link: https://youtu.be/GSbd9RkOWqA 
 
-A2 Video Link: https://youtu.be/RbTDWv1amvw
 
 ## Getting Started:
  1. Clone the repository: https://github.com/EMKNDN/prog7313-g2-2026-poe-fantastic-5-0.git
@@ -45,8 +44,8 @@ A2 Video Link: https://youtu.be/RbTDWv1amvw
 5. Set Budget Goals (Minimum and Maximum)
 6. Add Category
 7. Add Expenses
-9. Dress Up the cat (game)
-10. Quest Screen
+9. Dress Up the cat (game) - Own Feature
+10. Quest Screen - Own Feature
 11. Analysis
 12. Settings Screen with Dark Mode
    
@@ -156,449 +155,86 @@ Wever, B., 2021. Basic Form Validation in Android with Jetpack Compose. [online]
 
 ## Code Attribution Part 2:
 
-Title: Android: Correct way to initialize ViewModel with dependencies, ViewModelProviderFactory  
+Adam, E,. 2026. Sandbox. (Version 1.0)[Source code] Available at: <https://github.com/PROG7313-2026-EMDBN/Sandbox >[Accessed 25 April 2026]. 
 
-Author: Josip Domazet  
+Android Developers, 2026. Chip. [online] Available at<https://developer.android.com/develop/ui/compose/components/chip> [Accessed 27 April 2026].
 
-Date: 9 May 2023  
+Android Developers, 2026. Create ViewModels with dependencies. [online] Available at<https://developer.android.com/topic/libraries/architecture/viewmodel/viewmodel-factories#documentation > [Accessed 26 April 2026].
 
- Version: [14 May 2023]   
+Android Developers, 2026.  Create views into a database. [online] Available at<https://developer.android.com/training/data-storage/room/creating-views> [Accessed 25 April 2026].
+
+Android Developers, 2026. Creating ViewModels with dependencies. [online] Available at<https://developer.android.com/topic/libraries/architecture/viewmodel/viewmodel-factories> [Accessed 27 April 2026].
+
+Android Developers, 2026. Configure text fields. [online] Available at<https://developer.android.com/develop/ui/compose/text/user-input?textfield=state-based> [Accessed 28 April 2026].
+
+Android Developers, 2026. Date pickers. [online] Available at<https://developer.android.com/develop/ui/compose/components/datepickers> [Accessed 26 April 2026]. 
+
+Android Developers, 2026. Define data using room entities. [online] Available at<https://developer.android.com/training/data-storage/room/defining-data> [Accessed 25 April 2026].
+
+Android Developers, 2026. Defining relationships with Room (Foreign Keys). [online] Available at<https://developer.android.com/training/data-storage/room/relationships> [Accessed 25 April 2026].
+
+Android Developers, 2026. Indexing in Room for performance and constraints. [online] Available at<https://developer.android.com/training/data-storage/room#indexes> [Accessed 25 April 2026].
+
+Android Developers, 2026. Kotlin Coroutines on Android (viewModelScope usage). [online] Available at<https://developer.android.com/kotlin/coroutines> [Accessed 26 April 2026]. 
  
-Available: https://stackoverflow.com/questions/76210060/android-correct-way-toinitialize-viewmodel-with-dependencies-viewmodelprovide  
+Android Developers, 2026. Lists and grids. [online] Available at<https://developer.android.com/develop/ui/compose/lists#:~:text=verticalScroll()%20modifier.-,Lazy%20lists,the%20layout%20and%20scroll%20position> [Accessed 25 April 2026]. 
 
+Android Developers, 2026. Load and display images. [online] Available at<https://developer.android.com/develop/ui/compose/quick-guides/content/load-images#:~:text=:2.6.0'-,Load%20the%20image,and%20displays%20it%20once%20loaded > [Accessed 25 April 2026].  
 
+Android Developers, 2026. Quick guide to Animations in Compose. [online] Available at<https://developer.android.com/develop/ui/compose/animation/quick-guide> [Accessed 21 April 2026].  
 
-Title: Asynchronous flow  
+Android Developers, 2026. Recommendations for Android architecture. [online] Available at<https://developer.android.com/topic/architecture/views/recommendations-views> [Accessed 25 April 2026].  
 
-Author: JetBrains  
+Android Developers, 2026. Room Entities and Data Modeling in Android Apps. [online] Available at<https://developer.android.com/training/data-storage/room/defining-data> [Accessed 25 April 2026].
 
-Date: 15 March 2026  
-
-Version: Kotlin 2.0  
-
-Availability: https://kotlinlang.org/docs/flow.html#stateflow-and-sharedflow  
-
-
-
-Title: Basic Implementation of Room Database With Repository and ViewModel | Android Jetpack  
-
- Author: Caner Gures  
+Android Developers, 2026. Room Persistence Library - Entities and Relationships. [online] Available at<https://developer.android.com/training/data-storage/room/defining-data> [Accessed 24 April 2026].  
  
- Date:  6 December 2020  
+Android Developers, 2026. Save data in a local database using Room. [online] Available at<https://developer.android.com/training/data-storage/room#indexes > [Accessed 24 April 2026]. 
+JetBrains, 2026.  Asynchronous flow. [online] Available at<https://kotlinlang.org/docs/flow.html#stateflow-and-sharedflow> [Accessed  25 April 2026].  
+
+Android Developers, 2026. Validate input as the user types. [online] Available at<https://developer.android.com/develop/ui/compose/quick-guides/content/validate-input#:~:text=You%20can%20validate%20input%20as,matcher(email)> [Accessed 26 April 2026].
+
+Android Developers, 2026. ViewModel Overview - Android Architecture Components. [online] Available at< https://developer.android.com/topic/libraries/architecture/viewmodel > [Accessed 25 April 2026].
+
+Chatgpt, 2026. Layout Fix Issue. [online] Available at: <https://chatgpt.com/c/69f085cc-e170-83ea-ad43-de4bddcadcc7> [Accessed 28 April 2026].
+
+Dhivya, 2025. IconButton in Jetpack Compose. [online] Available at<https://medium.com/@dhivyakgf/iconbutton-in-jetpack-compose-bc1f1268c745 > [25 April Accessed 2026].
  
- Version: 1  
+Domazet, J., 2023. Android: Correct way to initialize ViewModel with dependencies, ViewModelProviderFactory. [online] Available at: <https://stackoverflow.com/questions/76210060/android-correct-way-toinitialize-viewmodel-with-dependencies-viewmodelprovide > [Accessed 24 April 2026].
+
+GeeksforGeeks, 2025.  Date Picker in Android using Jetpack Compose. [online] Available at<https://www.geeksforgeeks.org/kotlin/date-picker-in-android-using-jetpack-compose/> [Accessed 27 April 2026].
+
+Guedmioui, A., 2024 TextField & BasicTextField & BasicTextField2 - Jetpack Compose #5. [video online] Available at: <https://www.youtube.com/watch?v=ZTUhb3nk3og >[Accessed 26 April 2026].
+
+Gures, C., 2020.  Basic Implementation of Room Database With Repository and ViewModel | Android Jetpack. [online] Available at<https://medium.com/swlh/basic-implementation-of-room-database-with-repository-and-viewmodel-android-jetpack-8945b364d322> [Accessed 25 April 2026].
+
+Kotlin, 2026.  Button. [online] Available at<https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.text/to-double-or-null.html> [Accessed 26 April 2026].
+
+JetBrains, 2026.  Configure GitHub Actions for continuous integration of a Kotlin Multiplatform application. [online] Available at<https://kotlinlang.org/docs/multiplatform/github-actions-for-kmp.html#create-a-composite-action-for-gradle-setup> [Accessed 25 April 2026]. 
+
+JetBrains, 2026.  Kotlin Coroutines for asynchronous database operations. [online] Available at< https://kotlinlang.org/docs/coroutines-overview.html > [Accessed 25 April 2026]. 
+
+JetBrains, 2026. Kotlin Data Classes. [online] Available at< https://kotlinlang.org/docs/data-classes.html > [Accessed 25 April 2026]. 
+
+JetBrains, 2026.  Kotlin String to Number Conversion (toDoubleOrNull safety). [online] Available at< https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.text/to-double-or-null.html> [Accessed 26 April 2026].
+
+JetBrains, 2026. StateFlow and SharedFlow in Kotlin. [online] Available at<https://developer.android.com/training/data-storage/room#indexes> [Accessed 14 April 2026].  
+
+Lackner, P., 2023. Buttons - UX With Material3. [video online] Available at: <https://www.youtube.com/watch?v=2y4XiyJv0pQ> [Accessed 26 April 2026].
+
+Lackner, P., 2023. The BEST Way to Implement a Search In Jetpack Compose - Android Studio Tutorial. [video online] Available at: <https://www.youtube.com/watch?v=CfL6Dl2_dAE > [Accessed 26 April 2026].
+
+Lackner, P., 2022. Get a Complete list of Material Icons for Jetpack Compose. [video online] Available at: <https://www.youtube.com/watch?v=2y4XiyJv0pQ> [Accessed 25 April 2026].
+
+Lackner, P., 2021. How to Make a Clean Architecture Note App (MVVM / CRUD / Jetpack Compose) - Android Studio Tutorial. [video online] Available at: <https://www.youtube.com/watch?v=8YPXv7xKh2w&t=81s> [Accessed 25 April 2026].
+
+Newswire, 2025. Intro to Room using Jetpack Compose. [online] Available at<https://github.com/fwilhe2/improved-enigma/blob/main/.github/workflows/ci.yml > [25 April Accessed 2026].  
+
+Özyurt, B., 2024. UIState in Kotlin: Basic Information and Usage Tips for Android. [online] Available at<https://medium.com/@BerkOzyurt/uistate-in-kotlin-basic-information-andusage-tips-2b07683ddb3f> [Accessed 14 April 2026].
+
+Pisah, M.H., 2026. Room Database in Jetpack Compose: A Step-by-Step Guide for Android Development. [online] Available at<https://piashcse.medium.com/room-database-in-jetpack-compose-a-step-by-step-guide-for-android-development-6c7ae419105a> [Accessed 24 April 2026].
+
+San, S., 2021. Text Fields - Jetpack Compose. [video online] Available at: <https://www.youtube.com/watch?v=Vj9k0cmBqZE > [Accessed 26 April 2026].
  
-Availability: https://medium.com/swlh/basic-implementation-of-room-database-with-repository-and-viewmodel-android-jetpack-8945b364d322  
-
-
-Title: Button  
-
-Author: Android Developers  
-
-Date: 27 April 2026  
-
-Version: 1  
-
-Availability: https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.text/to-double-or-null.html  
-
-
-
-Title : Buttons - UX With Material3  
-
-Author: Phillipp Lackner  
-
-Date: 23 Jul 2023  
-
-Link: https://www.youtube.com/watch?v=2y4XiyJv0pQ  
-
-
-
-Title : Chip  
-
-Author: Android Developers  
-
-Date: 27 April 2026  
-
-Version: 1  
-
-Availability: https://developer.android.com/develop/ui/compose/components/chip  
-
-
-Title: Create ViewModels with dependencies  
-
-Author: Android Developers  
+Wilheim, F., 2026. improved-enigma. [online] Available at<https://github.com/fwilhe2/improved-enigma/blob/main/.github/workflows/ci.yml > [26 April Accessed 2026].  
  
-Date: 3 March 2026  
- 
-Version: 1  
-
-Availability: https://developer.android.com/topic/libraries/architecture/viewmodel/viewmodel-factories#documentation 
-
-
-Title : Creating ViewModels with dependencies  
-
-Author: Android Developers  
-
- Date: 12 January 2026  
- 
- Version: Lifecycle 2.8+  
- 
-Availability: https://developer.android.com/topic/libraries/architecture/viewmodel/viewmodel-factories
-
-
-Title: Create views into a database  
-
-Author: Android Developers  
-
-Date: 3 March 2026  
-
-Version: 2.1.0  
-
-Availability: https://developer.android.com/training/data-storage/room/creating-views  
-
-
-
-Title: Configure GitHub Actions for continuous integration of a Kotlin Multiplatform application  
-
-Author: JetBrains  
-
-Date: 18 March 2026  
-
-Version: Java 17  
-
-Availability: https://kotlinlang.org/docs/multiplatform/github-actions-for-kmp.html#create-a-composite-action-for-gradle-setup  
-
-
-Title: Configure text fields  
-
-Author: Android Developers  
-
-Date: 27 April 2026  
-
-Version: 1  
-
-Availability: https://developer.android.com/develop/ui/compose/text/user-input?textfield=state-based 
-
-
-Title : Date Picker in Android using Jetpack Compose  
-
-Author: GeeksforGeeks  
-
- Date: 23 July 2025  
- 
- Version: 1  
- 
-Availability: https://www.geeksforgeeks.org/kotlin/date-picker-in-android-using-jetpack-compose/
-
-
-Title: Date pickers  
-
- Author: Android Developers  
- 
- Date: 27 April 2026  
- 
- Version: 1  
- 
-Availability: https://developer.android.com/develop/ui/compose/components/datepickers  
-
- 
-Title: Define data using room entities  
-
-Author: Android Developers  
-
-Date: 05 April 2026  
-
-Version: Room 2.6+   
-
-Availability: https://developer.android.com/training/data-storage/room/defining-data  
-
-
-Title: Defining relationships with Room (Foreign Keys)  
-
- Author: Android Developers  
- 
- Date: 05 April 2026  
- 
- Version: Room 2.6+  
- 
- 
- Availability: https://developer.android.com/training/data-storage/room/relationships 
-
-
-Title : Get a Complete list of Material Icons for Jetpack Compose  
-
-Author: Phillipp Lackner  
-
-Date: 27 May 2022  
-
-Link: https://www.youtube.com/watch?v=Vj9k0cmBqZE  
-
-
-Title : How to Make a Clean Architecture Note App (MVVM / CRUD / Jetpack Compose) - Android Studio Tutorial  
-
-Author: Phillipp Lackner  
-
-Date: 22 Sept 2021  
-
-Link: https://www.youtube.com/watch?v=8YPXv7xKh2w&t=81s  
-
-
-Title: IconButton in Jetpack Compose  
-
- Author: Dhivya  
- 
- Date: 5 August 2025  
- 
- Version: 1  
- 
- Availability:  https://medium.com/@dhivyakgf/iconbutton-in-jetpack-compose-bc1f1268c745  
- 
-
-Title: Indexing in Room for performance and constraints  
-
- Author: Android Developers  
- 
- Date: 05 April 2026  
- 
- Version: Room 2.6+  
- 
- 
- Availability: https://developer.android.com/training/data-storage/room#indexes 
-
-
-Title: improved-enigma  
-
-Author:  Florian Wilhelm  
-
-Date: 20 November 2025  
- 
- Version: 1  
- 
- Availability: https://github.com/fwilhe2/improved-enigma/blob/main/.github/workflows/ci.yml  
- 
-
-Title: Intro to Room using Jetpack Compose  
-
-Author:  Newswire  
-
-Date: 5 May 2025  
-
-Version: 1  
-
-Availability: https://medium.com/@madhav2002/why-you-should-use-the-repository-pattern-in-android-232c73c963ef   
-
-
-Title: Kotlin Coroutines on Android (viewModelScope usage)  
-
- Author: Android Developers  
- 
- Date: 20 February 2026  
- 
- Version: Coroutines 1.8+  
- 
- Availability: https://developer.android.com/kotlin/coroutines  
- 
-
-Title: Kotlin Coroutines for asynchronous database operations  
-
-Author: JetBrains  
-
-Date: 20 February 2026  
-
-Version: Kotlin Coroutines 1.8+  
-
-Availability: https://kotlinlang.org/docs/coroutines-overview.html  
-
-
-Title: Kotlin Data Classes  
-
-Author: JetBrains  
-
-Date: 01 January 2026  
-
-Version: Kotlin 2.0  
-
-Availability: https://kotlinlang.org/docs/data-classes.html  
-
-
- Title: Kotlin String to Number Conversion (toDoubleOrNull safety)  
- 
- Author: JetBrains  
- 
- Date: 01 January 2026  
- 
- Version: Kotlin 2.0  
- 
- Availability: https://kotlinlang.org/api/latest/jvm/stdlib/kotlin.text/to-double-or-null.html  
- 
-
-Title : Layout Issue Fix  
-
-Author: Chat GPT  
-
-Date: 28 April 2026  
-
-Link: https://chatgpt.com/c/69f085cc-e170-83ea-ad43-de4bddcadcc7  
-
-
-Title: Lists and grids  
-
-Author: Android Developers  
- 
-Date: 27 April 2026  
- 
-Version: 1  
- 
-Availability: https://developer.android.com/develop/ui/compose/lists#:~:text=verticalScroll()%20modifier.-,Lazy%20lists,the%20layout%20and%20scroll%20position  
-
-
-Title : Load and display images  
-
-Author: Android Developers  
-
-Date: 27 April 2026  
-
-Version: 1  
-
-Availability: https://developer.android.com/develop/ui/compose/quick-guides/content/load-images#:~:text=:2.6.0'-,Load%20the%20image,and%20displays%20it%20once%20loaded  
-
-
-Title: Quick guide to Animations in Compose  
-
-Author: Android Developers  
-
-Date: 27 April 2026  
-
-Version: 1  
-
-Available: https://developer.android.com/develop/ui/compose/animation/quick-guide  
-
-
-Title : Recommendations for Android architecture (Views)  
-
-Author: Android Developers  
-
-Date: 2 April 2026  
-
-Version: 1  
-
-Availability: https://developer.android.com/topic/architecture/views/recommendations-views  
-
-
-Title: Room Database in Jetpack Compose: A Step-by-Step Guide for Android Development  
-
-Author: Mehedi Hassan Piash  
-
-Date: 31 October 2024  
-
-Version: Room 2.6.1  
-
-Availability: https://piashcse.medium.com/room-database-in-jetpack-compose-a-step-by-step-guide-for-android-development-6c7ae419105a  
-
-
-Title: Room Entities and Data Modeling in Android Apps  
-
-Author: Android Developers  
-
-Date: 05 April 2026  
-
-Version: Room 2.6+  
-
-Availability: https://developer.android.com/training/data-storage/room/defining-data  
-
-
-Title: Room Persistence Library - Entities and Relationships  
-
- Author: Android Developers  
- 
- Date: 05 April 2026  
- 
- Version: Room 2.6+  
- 
- Availability: https://developer.android.com/training/data-storage/room/defining-data  
- 
-
-Title : Sandbox  
-
-Author: Ebrahim Adam  
-
-Date: 2 March 2026  
-
-Link: https://github.com/PROG7313-2026-EMDBN/Sandbox   
-
-
-Title: Save data in a local database using Room  
-
-Author: Android Developers  
-
-Date: 05 April 2026  
-
-Version: Room 2.6+  
-
-Availability: https://developer.android.com/training/data-storage/room#indexes 
-
-
- Title: StateFlow and SharedFlow in Kotlin  
- 
- Author: JetBrains  
- 
- Date: 15 March 2026  
- 
- Version: Kotlin 2.0  
- 
- Availability: https://kotlinlang.org/docs/flow.html#stateflow-and-sharedflow  
- 
-
-Title : TextField & BasicTextField & BasicTextField2 - Jetpack Compose #5  
-
-Author: Ahmed Guedmioui  
-
-Date: 22 Feb 2024  
-
-Link: https://www.youtube.com/watch?v=ZTUhb3nk3og  
-
- 
-Title : Text Fields - Jetpack Compose  
-
-Author: Stevdza -San  
-
-Date: 12 Jul 2021  
-
-Link: https://www.youtube.com/watch?v=Vj9k0cmBqZE
-
- 
-Title : The BEST Way to Implement a Search In Jetpack Compose - Android Studio Tutorial  
-
-Author: Phillipp Lackner  
-
-Date: 8 Feb 2023  
-
-Link: https://www.youtube.com/watch?v=CfL6Dl2_dAE 
-
-
-Title: UIState in Kotlin: Basic Information and Usage Tips for Android  
-
-Author: Berk Özyurt  
-
-Date: 11 February 2024  
-
-Version: 1  
-
-Available: https://medium.com/@BerkOzyurt/uistate-in-kotlin-basic-information-andusage-tips-2b07683ddb3f 
-
-
-Title: Validate input as the user types  
-
-Author: Android Developers  
-
-Date: 27 April 2026  
-
-Version: API level 21  
-
-Availability: https://developer.android.com/develop/ui/compose/quick-guides/content/validate-input#:~:text=You%20can%20validate%20input%20as,matcher(email)
-
-Title: ViewModel Overview - Android Architecture Components
-Author: Android Developers
-Date: 10 January 2026
-Version: Lifecycle 2.8+
-Availability: https://developer.android.com/topic/libraries/architecture/viewmodel 
