@@ -1,10 +1,8 @@
 
 <div align="center">
   <a href="https://github.com/github_username/repo_name">
-    <img width="150" height="150" alt="cat" src="https://github.com/user-attachments/assets/3aadefa3-72c1-49f1-9a3a-775ce492314f" />
+   <img width="150" height="150" alt="cat" src="https://github.com/user-attachments/assets/7c23ded9-f5ac-49a3-9602-131236b7c1ec" />
   </a>
-
-
 
 <h3 align="center"> 🐱 CatNip:The Budgeting Tracker For Cats 🐱 </h3>
 
@@ -51,16 +49,16 @@ Summative Video Link: https://youtu.be/GSbd9RkOWqA
    
 ## Screenshots
 ### SplashScreen
-<img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/b7554ee2-8506-4ae3-a66f-803cd30dc4b0" />
+<img width="479" height="835" alt="Screenshot 2026-04-28 103004" src="https://github.com/user-attachments/assets/342ab403-d42a-4ce9-b3b4-f9319de6e4f9" />
 
 
 ### Login/Signup
-<img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/322114bf-5dd3-4bc3-86a3-42c34f63132e" />
+<img width="479" height="835" alt="Screenshot 2026-04-28 103051" src="https://github.com/user-attachments/assets/217e4329-2d41-409d-8a0a-d6e94a423a9e" />
 <br>
-<img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/a0ac00e2-cbfa-414a-8e3a-816e533d38f2" />
+<img width="479" height="835" alt="Screenshot 2026-06-01 005941" src="https://github.com/user-attachments/assets/94e029ed-10c5-4def-a423-f5b46462ab66" />
 
 ### Home Screen
-<img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/1fd2be15-2bc9-4f4d-8149-fe26825e2f48" />
+<img width="479" height="835" alt="Screenshot 2026-06-03 124247" src="https://github.com/user-attachments/assets/3c796cbd-3f5e-4984-a56c-5deab3f2d021" />
 
 ### Profile
 <img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/dbd86376-e28a-4836-a916-b140637cd90e" />
@@ -72,39 +70,39 @@ Summative Video Link: https://youtu.be/GSbd9RkOWqA
 <img width="368" height="95" alt="image" src="https://github.com/user-attachments/assets/91a71d41-e58d-47de-9433-13f55b002b01" />
 
 ### Budget
-<img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/06a8bd76-fd1a-4f8c-83cc-621eb8099bda" />
+<img width="479" height="855" alt="Screenshot 2026-05-22 074400" src="https://github.com/user-attachments/assets/7cdf5ded-62d8-4b0b-a787-7770338db7ec" />
 <br>
-<img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/01abac96-aa65-4f10-a335-b1855f467dc6" />
+<img width="479" height="855" alt="Screenshot 2026-06-03 124358" src="https://github.com/user-attachments/assets/bc90804c-9e76-4d14-85c0-b82fb77cb01b" />
 
 ### Categories
-<img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/573f6f94-7961-4d8b-b283-da0d66c0b780" />
+<img width="479" height="855" alt="Screenshot 2026-06-03 124502" src="https://github.com/user-attachments/assets/e2d69e6f-3da3-4910-8979-8382ad3ad939" />
 <br>
-<img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/d120c35c-2ec1-49b8-9192-1f9fc908f97a" />
+<img width="479" height="855" alt="Screenshot 2026-06-03 124530" src="https://github.com/user-attachments/assets/f4d95f1d-743a-4378-bc22-5d4fca9ad1b0" />
 <br>
 <img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/1037e834-410b-4bba-b504-d3695a13bee6" />
 <br>
 <img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/912a9240-c952-4a70-9b6a-e19d643151b5" />
 
 ### Expense Entries
-<img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/df3a994b-2b33-40e0-9f6c-6d2cd56ca38b" />
+<img width="479" height="855" alt="Screenshot 2026-06-03 124629" src="https://github.com/user-attachments/assets/ff3aff9c-7ab9-4f0d-893f-2db26cdd3acc" />
 <br>
-<img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/52b69818-3638-4d6d-b557-b35f1a707355" />
+<img width="479" height="855" alt="Screenshot 2026-06-03 124706" src="https://github.com/user-attachments/assets/86eb7c91-7d7f-433f-a50f-cf2ddfa622d2" />
 <br>
-<img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/df58b362-ebca-40e7-a1dd-78f39ccc178f" />
+<img width="479" height="855" alt="Screenshot 2026-06-03 124731" src="https://github.com/user-attachments/assets/201b2203-f800-4ee6-b2c5-76fc365960b0" />
 <br>
 <img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/2eff1b5c-a022-4d21-bef6-c517cf70aca0" />
 
 ### Cat Dressup
-<img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/632801ed-913c-4ca3-8ffa-7f7cf632db6e" />
+<img width="479" height="855" alt="Screenshot 2026-06-03 124830" src="https://github.com/user-attachments/assets/d69cfcf2-6ad0-45ca-a279-28f90e4073b0" />
 
 ### Catnip Quests
-<img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/b6db0587-5a3d-40cd-9cf9-dbb3115ea5cb" />
+<img width="479" height="855" alt="Screenshot 2026-05-31 134045" src="https://github.com/user-attachments/assets/fdb81679-4688-4b7a-b05b-6e0d594e86ed" />
 
 ### Analysis
-<img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/308cee71-cf8f-4826-8ab2-e64ca9fc165c" />
+<img width="479" height="855" alt="Screenshot 2026-06-03 124925" src="https://github.com/user-attachments/assets/4636ee9f-f63d-4963-a839-20f26a4691f0" />
 
 ### Settings
-<img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/87a09d44-3ecc-4f06-b451-c41b3b5fbe90" />
+<img width="479" height="855" alt="Screenshot 2026-06-03 124946" src="https://github.com/user-attachments/assets/c7ad9886-bb9d-41f3-a23e-38758b495aaf" />
 
 <br>
 
