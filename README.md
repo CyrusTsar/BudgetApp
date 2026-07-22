@@ -61,13 +61,13 @@ Summative Video Link: https://youtu.be/GSbd9RkOWqA
 <img width="479" height="835" alt="Screenshot 2026-06-03 124247" src="https://github.com/user-attachments/assets/3c796cbd-3f5e-4984-a56c-5deab3f2d021" />
 
 ### Profile
-<img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/dbd86376-e28a-4836-a916-b140637cd90e" />
+<img width="479" height="835" alt="Screenshot 2026-06-03 125032" src="https://github.com/user-attachments/assets/009c3742-9696-4082-bda0-750efed7ac95" />
 
 ### Navigation Drawer
-<img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/3d4c945f-6ce0-4a20-82a3-027f5ffedcf7" />
+<img width="479" height="835" alt="Screenshot 2026-06-03 124326" src="https://github.com/user-attachments/assets/f565127b-23f4-4392-819f-7b0d527634db" />
 
 ### Bottom Navigation
-<img width="368" height="95" alt="image" src="https://github.com/user-attachments/assets/91a71d41-e58d-47de-9433-13f55b002b01" />
+<img width="368" height="95" alt="Screenshot 2026-04-28 103307" src="https://github.com/user-attachments/assets/3eb509ee-e799-46b3-818f-624e829ad9ba" />
 
 ### Budget
 <img width="479" height="855" alt="Screenshot 2026-05-22 074400" src="https://github.com/user-attachments/assets/7cdf5ded-62d8-4b0b-a787-7770338db7ec" />
@@ -79,9 +79,6 @@ Summative Video Link: https://youtu.be/GSbd9RkOWqA
 <br>
 <img width="479" height="855" alt="Screenshot 2026-06-03 124530" src="https://github.com/user-attachments/assets/f4d95f1d-743a-4378-bc22-5d4fca9ad1b0" />
 <br>
-<img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/1037e834-410b-4bba-b504-d3695a13bee6" />
-<br>
-<img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/912a9240-c952-4a70-9b6a-e19d643151b5" />
 
 ### Expense Entries
 <img width="479" height="855" alt="Screenshot 2026-06-03 124629" src="https://github.com/user-attachments/assets/ff3aff9c-7ab9-4f0d-893f-2db26cdd3acc" />
@@ -90,7 +87,7 @@ Summative Video Link: https://youtu.be/GSbd9RkOWqA
 <br>
 <img width="479" height="855" alt="Screenshot 2026-06-03 124731" src="https://github.com/user-attachments/assets/201b2203-f800-4ee6-b2c5-76fc365960b0" />
 <br>
-<img width="479" height="855" alt="image" src="https://github.com/user-attachments/assets/2eff1b5c-a022-4d21-bef6-c517cf70aca0" />
+
 
 ### Cat Dressup
 <img width="479" height="855" alt="Screenshot 2026-06-03 124830" src="https://github.com/user-attachments/assets/d69cfcf2-6ad0-45ca-a279-28f90e4073b0" />
